@@ -1,0 +1,12 @@
+[workspace]
+channels = ["conda-forge"]
+name = "quantum"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.13.7,<3.14"
+amaranth = ">=0.5.7,<0.6"
+yosys = ">=0.57,<0.58"
